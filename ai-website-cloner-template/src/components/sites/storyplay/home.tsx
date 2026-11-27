@@ -11,6 +11,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Globe2,
+  ListChecks,
   SquarePen,
 } from "lucide-react";
 import { storyConcepts } from "./story-concepts";
@@ -63,6 +64,8 @@ export function StoryplayHome() {
             <span />
             <Link href="/worlds">
               <Globe2 size={15} /> {ui(" 世界设定 ")}</Link>
+            <Link href="/continuity-demo" data-testid="continuity-demo-link">
+              <ListChecks size={15} /> {ui(" 体验连续性审稿 ")}</Link>
           </div>
         </section>
         <section className="lapian-section" aria-labelledby="lapian-heading">
